@@ -1,0 +1,90 @@
+{
+  "@@locale": "es",
+
+  "appTitle": "FitKitchen",
+
+  "hello": "Hola",
+  "settings": "Configuración",
+  "profile": "Perfil",
+  "logout": "Cerrar sesión",
+  "cancel": "Cancelar",
+  "save": "Guardar",
+  "delete": "Eliminar",
+  "search": "Buscar",
+  "generate": "Generar",
+  "reset": "Resetear",
+  "history": "Historial",
+  "achievements": "Logros",
+  "calculators": "Calculadoras",
+  "articles": "Artículos",
+
+  "personalizedMealPlanner": "Planificador de Comidas Personalizado",
+  "controlCaloriesAndMacros": "Controla tus calorías y macros en un solo lugar",
+
+  "generateRecipes": "Generar Recetas",
+  "generating": "Generando...",
+  "searchRecipesOrIngredients": "Buscar recetas o ingredientes",
+  "recipes": "recetas",
+  "noRecipesYet": "No hay recetas aún",
+  "generateFirstRecipes": "Genera tus primeras recetas personalizadas",
+  "noRecipesFound": "No se encontraron recetas",
+  "tryDifferentSearch": "Intenta con otra búsqueda o filtro",
+
+  "dailyProgress": "Progreso Diario",
+  "calories": "Calorías",
+  "protein": "Proteína",
+  "carbs": "Carbohidratos",
+  "fats": "Grasas",
+  "kcal": "kcal",
+
+  "breakfast": "Desayuno",
+  "lunch": "Almuerzo",
+  "dinner": "Cena",
+  "snack": "Snack",
+
+  "recipeDetail": "Detalle de Receta",
+  "markAsConsumed": "Marcar como Consumida",
+  "recipeMarkedAsConsumed": "Receta marcada como consumida",
+
+  "generationOptions": "Opciones de Generación",
+  "recipeFocus": "Enfoque de las recetas:",
+  "mealType": "Tipo de comida:",
+  "numberOfRecipes": "Número de recetas:",
+
+  "balanced": "Balanceadas",
+  "lowCalorie": "Bajas en Calorías",
+  "highProtein": "Altas en Proteínas",
+  "lowCarb": "Bajas en Carbohidratos",
+  "highEnergy": "Altas en Energía",
+
+  "balancedDesc": "Equilibrio perfecto de nutrientes",
+  "lowCalorieDesc": "300-400 kcal por porción",
+  "highProteinDesc": "+30g de proteína por porción",
+  "lowCarbDesc": "Máximo 20g de carbohidratos",
+  "highEnergyDesc": "600-800 kcal por porción",
+
+  "resetProgress": "Resetear Progreso",
+  "resetConfirmTitle": "Resetear Progreso",
+  "resetConfirmMessage": "¿Estás seguro de que quieres eliminar todas las recetas de hoy y reiniciar tu progreso diario?\n\nEsta acción no se puede deshacer.",
+  "resetSuccessMessage": "Progreso diario reseteado correctamente",
+  "resetErrorMessage": "Error al resetear: {error}",
+
+  "recipesGenerated": "¡{count} recetas {focus} generadas!",
+
+  "errorGeneratingRecipes": "Error al generar recetas",
+  "profileNotFound": "Error: Perfil no encontrado",
+
+  "markAsConsumed": "Marcar como consumida",
+  "alreadyConsumed": "Ya consumida",
+
+  "objective": "Objetivo",
+  "loseWeight": "Bajar de Peso",
+  "gainMuscle": "Ganar Músculo",
+  "gainWeight": "Subir de Peso",
+  "maintain": "Mantener",
+
+  "language": "Idioma",
+  "english": "Inglés",
+  "spanish": "Español",
+  "changeLanguage": "Cambiar Idioma"
+}

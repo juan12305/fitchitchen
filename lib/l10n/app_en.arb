@@ -1,0 +1,110 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "FitKitchen",
+  "@appTitle": {
+    "description": "The application title"
+  },
+
+  "hello": "Hello",
+  "settings": "Settings",
+  "profile": "Profile",
+  "logout": "Logout",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "search": "Search",
+  "generate": "Generate",
+  "reset": "Reset",
+  "history": "History",
+  "achievements": "Achievements",
+  "calculators": "Calculators",
+  "articles": "Articles",
+
+  "personalizedMealPlanner": "Personalized Meal Planner",
+  "controlCaloriesAndMacros": "Control your calories and macros in one place",
+
+  "generateRecipes": "Generate Recipes",
+  "generating": "Generating...",
+  "searchRecipesOrIngredients": "Search recipes or ingredients",
+  "recipes": "recipes",
+  "noRecipesYet": "No recipes yet",
+  "generateFirstRecipes": "Generate your first personalized recipes",
+  "noRecipesFound": "No recipes found",
+  "tryDifferentSearch": "Try a different search or filter",
+
+  "dailyProgress": "Daily Progress",
+  "calories": "Calories",
+  "protein": "Protein",
+  "carbs": "Carbs",
+  "fats": "Fats",
+  "kcal": "kcal",
+
+  "breakfast": "Breakfast",
+  "lunch": "Lunch",
+  "dinner": "Dinner",
+  "snack": "Snack",
+
+  "recipeDetail": "Recipe Detail",
+  "markAsConsumed": "Mark as Consumed",
+  "recipeMarkedAsConsumed": "Recipe marked as consumed",
+
+  "generationOptions": "Generation Options",
+  "recipeFocus": "Recipe focus:",
+  "mealType": "Meal type:",
+  "numberOfRecipes": "Number of recipes:",
+
+  "balanced": "Balanced",
+  "lowCalorie": "Low Calorie",
+  "highProtein": "High Protein",
+  "lowCarb": "Low Carb",
+  "highEnergy": "High Energy",
+
+  "balancedDesc": "Perfect balance of nutrients",
+  "lowCalorieDesc": "300-400 kcal per serving",
+  "highProteinDesc": "+30g protein per serving",
+  "lowCarbDesc": "Maximum 20g carbs",
+  "highEnergyDesc": "600-800 kcal per serving",
+
+  "resetProgress": "Reset Progress",
+  "resetConfirmTitle": "Reset Progress",
+  "resetConfirmMessage": "Are you sure you want to delete all today's recipes and reset your daily progress?\n\nThis action cannot be undone.",
+  "resetSuccessMessage": "Daily progress reset successfully",
+  "resetErrorMessage": "Error resetting: {error}",
+  "@resetErrorMessage": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+
+  "recipesGenerated": "{count} {focus} recipes generated!",
+  "@recipesGenerated": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "focus": {
+        "type": "String"
+      }
+    }
+  },
+
+  "errorGeneratingRecipes": "Error generating recipes",
+  "profileNotFound": "Error: Profile not found",
+
+  "markAsConsumed": "Mark as consumed",
+  "alreadyConsumed": "Already consumed",
+
+  "objective": "Objective",
+  "loseWeight": "Lose Weight",
+  "gainMuscle": "Gain Muscle",
+  "gainWeight": "Gain Weight",
+  "maintain": "Maintain",
+
+  "language": "Language",
+  "english": "English",
+  "spanish": "Spanish",
+  "changeLanguage": "Change Language"
+}
